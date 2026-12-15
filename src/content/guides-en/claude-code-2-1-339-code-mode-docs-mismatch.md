@@ -1,6 +1,6 @@
 ---
 title: "Claude Code 2.1.339 says Code Mode added Remote Control. Why do the docs still say you can't use it?"
-description: "Checked on 2026-12-08. This article sets the 2.1.339 release notes beside the Code Mode docs opened that day, and keeps two claims separate: Remote Control, /background, and /fork, and what happens when you resume a Code Mode session with Code Mode off. It did not install or start Claude Code."
+description: "First compared on 2026-12-08 and checked again on 2026-12-15. The 2.1.339 release notes say Code Mode added Remote Control, /background, and /fork, while the Code Mode docs still list these as limited. This article keeps the two statements separate. It did not install or start Claude Code."
 date: "2026-12-08"
 article_type: explainer
 tags: [claude-code, code-mode, remote-control]
@@ -23,17 +23,19 @@ faq:
       This article does not change that older guide. That guide recorded the resume limit from the docs opened on 2026-11-22. This article only records that the 2.1.339 release notes and the Code Mode docs opened on 2026-12-08 still disagree. For how to turn Code Mode on, and what auto mode checks, see [How to turn on Claude Code's Code Mode, and what auto mode actually checks](/en/guides/claude-code-code-mode/).
 ---
 
-> Checked on 2026-12-08 (Beijing time). This article is based on Anthropic's official [changelog](https://code.claude.com/docs/en/changelog), the [CHANGELOG.md on GitHub](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), the [English Code Mode page](https://code.claude.com/docs/en/code-mode), and the [Chinese Code Mode page](https://code.claude.com/docs/zh-CN/code-mode), opened that day. The docs changelog dates 2.1.339 as December 7, 2026. GitHub's CHANGELOG.md has the same two Code Mode lines under 2.1.339, but that section does not print a date. This article did not install or start Claude Code, did not set `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE`, did not run `claude --continue` or `claude --resume`, did not open Remote Control, and did not run `/background` or `/fork`. It compares public wording only. It does not decide which page describes runtime behavior.
+> First compared on 2026-12-08 (Beijing time) and checked again on 2026-12-15 (Beijing time). This article is based on Anthropic's official [changelog](https://code.claude.com/docs/en/changelog), the [CHANGELOG.md on GitHub](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), the [English Code Mode page](https://code.claude.com/docs/en/code-mode), and the [Chinese Code Mode page](https://code.claude.com/docs/zh-CN/code-mode), opened that day. The docs changelog dates 2.1.339 as December 7, 2026. Where the text below says "that day", it means 2026-12-08. GitHub's CHANGELOG.md has the same two Code Mode lines under 2.1.339, but that section does not print a date. This article did not install or start Claude Code, did not set `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE`, did not run `claude --continue` or `claude --resume`, did not open Remote Control, and did not run `/background` or `/fork`. It compares public wording only. It does not decide which page describes runtime behavior.
 
-If you already use Code Mode, the 2.1.339 release notes can sound as if three things are now allowed: Remote Control, moving the session to the background, and resuming an old Code Mode session after Code Mode is turned off.
+On the 2026-12-15 check, the newest version in the docs changelog was 2.1.347, dated December 14, 2026. The two 2.1.339 lines were still there. Between 2.1.340 and 2.1.347, the only entries that mention Code Mode are two fixes in 2.1.340. None of them mentions a change to Remote Control, `/background`, `/fork`, or resuming. The Code Mode pages opened on 2026-12-15, in English and Chinese, still had the limitations list and resume warning quoted below. The last-modified time recorded in the pages was 2026-12-12 02:57 for English and 2026-12-12 06:33 for Chinese (Beijing time).
 
-Open the Code Mode docs on the same day, and the limitations list and the resume warning still say something else.
+If you already use Code Mode, the 2.1.339 release notes can sound as if some limits are gone: Remote Control now works in Code Mode, a session can move to the background, and an old Code Mode session can be resumed after Code Mode is turned off.
+
+But the Code Mode docs opened on 2026-12-08 and again on 2026-12-15 still have a different limitations list and resume warning.
 
 This is not a setup tutorial. For how to turn Code Mode on, and what auto mode checks, see the existing guide [How to turn on Claude Code's Code Mode, and what auto mode actually checks](/en/guides/claude-code-code-mode/). For the tool page, see [Claude Code](/en/tool/claude-code/). This article does not edit those pages.
 
 ## Read the two official texts separately
 
-The docs [changelog](https://code.claude.com/docs/en/changelog) says the page is generated from CHANGELOG.md on GitHub. When opened on 2026-12-08, the newest version heading was **2.1.339**, dated December 7, 2026.
+The docs [changelog](https://code.claude.com/docs/en/changelog) says the page is generated from CHANGELOG.md on GitHub. When opened on 2026-12-08, the newest version heading was **2.1.339**, dated December 7, 2026. When opened again on 2026-12-15, the newest version was 2.1.347.
 
 The two lines about Code Mode are:
 
@@ -115,8 +117,8 @@ A cautious step that is still in the docs is this: if you want the resumed sessi
 1. Check the version you have. The docs changelog records these two changes under 2.1.339, dated December 7, 2026. Do not apply that release-note sentence to an older version. This article did not run `claude --version`.
 2. Keep the release notes and the Code Mode docs as separate records. Do not let one page overwrite the other.
 3. If you need to resume and stay in Code Mode, keep the switch on, as the docs warning says. Do not assume that turning the switch off will let you continue with the ordinary tools.
-4. Do not plan Remote Control or a background copy inside Code Mode from the release notes alone, unless the feature docs you open say the same thing. When opened on 2026-12-08, they did not.
+4. Do not plan Remote Control or a background copy inside Code Mode from the release notes alone, unless the feature docs you open say the same thing. When opened on 2026-12-08 and on 2026-12-15, they did not.
 
 ## What this article did not check
 
-We only opened the official pages listed above. We did not install Claude Code, upgrade to 2.1.339, open Code Mode, resume a session, use Remote Control, or run `/background` or `/fork`. The conflict here is a wording check, not a runtime test. If the official pages have changed by the time you read this, use the pages as they are then.
+We only opened the official pages listed above, once on 2026-12-08 and again on 2026-12-15. We did not install Claude Code, upgrade to 2.1.339, open Code Mode, resume a session, use Remote Control, or run `/background` or `/fork`. The conflict here is a wording check, not a runtime test. If the official pages have changed by the time you read this, use the pages as they are then.

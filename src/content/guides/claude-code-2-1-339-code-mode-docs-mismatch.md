@@ -1,6 +1,6 @@
 ---
 title: "Claude Code 2.1.339 说 Code Mode 加上了 Remote Control，文档为什么还写不能用？"
-description: "核查日 2026-12-08。对照 2.1.339 更新说明和当天打开的 Code Mode 中英文文档，分开记录 Remote Control、/background、/fork，以及关掉 Code Mode 后恢复会话的两处说法。没有安装或启动 Claude Code。"
+description: "2026-12-08 首次对照，2026-12-15 复核。2.1.339 更新说明写 Code Mode 加上了 Remote Control、/background 和 /fork，Code Mode 文档仍写这些受限。本文分开记录两处说法，没有安装或启动 Claude Code。"
 date: "2026-12-08"
 article_type: explainer
 tags: [claude-code, code-mode, remote-control]
@@ -23,17 +23,19 @@ faq:
       本文不改那篇旧文。那篇按 2026-11-22 打开的文档，记录了当时的恢复限制。这次只说明 2.1.339 更新说明和 2026-12-08 打开的 Code Mode 文档仍不一致。开启方法和自动模式检查什么，仍看那篇：[Claude Code 的 Code Mode 怎么开，自动模式会检查什么](/zh/guides/claude-code-code-mode/)。
 ---
 
-> 核查日：2026-12-08（北京时间）。依据当天打开的 Anthropic 官方 [changelog](https://code.claude.com/docs/en/changelog)、GitHub 上的 [CHANGELOG.md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)、[Code Mode 英文页](https://code.claude.com/docs/en/code-mode) 和 [Code Mode 中文页](https://code.claude.com/docs/zh-CN/code-mode)。文档站 changelog 把 2.1.339 标为 December 7, 2026。GitHub 上的 CHANGELOG.md 同一版本有同样两句，但那一段没有写日期。本文没有安装或启动 Claude Code，没有设置 `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE`，没有执行 `claude --continue` 或 `claude --resume`，没有打开 Remote Control，也没有运行 `/background` 或 `/fork`。下面只对照公开文字，不裁决哪一页代表运行时行为。
+> 核查日：2026-12-08（北京时间）首次对照，2026-12-15（北京时间）复核。依据当天打开的 Anthropic 官方 [changelog](https://code.claude.com/docs/en/changelog)、GitHub 上的 [CHANGELOG.md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)、[Code Mode 英文页](https://code.claude.com/docs/en/code-mode) 和 [Code Mode 中文页](https://code.claude.com/docs/zh-CN/code-mode)。文档站 changelog 把 2.1.339 标为 December 7, 2026。下文说“当天”，指 2026-12-08。GitHub 上的 CHANGELOG.md 同一版本有同样两句，但那一段没有写日期。本文没有安装或启动 Claude Code，没有设置 `CLAUDE_CODE_EXPERIMENTAL_CODE_MODE`，没有执行 `claude --continue` 或 `claude --resume`，没有打开 Remote Control，也没有运行 `/background` 或 `/fork`。下面只对照公开文字，不裁决哪一页代表运行时行为。
 
-如果你已经在用 Code Mode，2.1.339 的更新说明容易让人以为三件事已经放开：Remote Control、把会话放到后台，以及关掉 Code Mode 之后再恢复旧会话。
+2026-12-15 复核时，文档站 changelog 的最新版本是 2.1.347，日期 December 14, 2026。2.1.339 的这两句仍在。2.1.340 到 2.1.347 之间，提到 Code Mode 的只有 2.1.340 的两条修复，没有再写 Remote Control、`/background`、`/fork` 或恢复会话的变化。2026-12-15 打开的 Code Mode 中英文页，限制清单和恢复警告仍是下文引用的说法。页面内记录的最后修改时间是英文页 2026-12-12 02:57、中文页 2026-12-12 06:33（北京时间）。
 
-同一天再打开 Code Mode 文档，限制清单和恢复警告还是另一套说法。
+如果你已经在用 Code Mode，2.1.339 的更新说明容易让人以为有几处限制已经放开：Code Mode 里可以用 Remote Control，可以把会话放到后台，关掉 Code Mode 后也能再恢复旧会话。
+
+但 2026-12-08 和 2026-12-15 打开的 Code Mode 文档，限制清单和恢复警告仍是另一套说法。
 
 这不是一篇开启教程。开启步骤、自动模式检查什么，见已有指南 [Claude Code 的 Code Mode 怎么开，自动模式会检查什么](/zh/guides/claude-code-code-mode/)。工具简介见 [Claude Code](/zh/tool/claude-code/)。本文不改这些旧文。
 
 ## 两处官方文字，先分开抄下来
 
-文档站的 [changelog](https://code.claude.com/docs/en/changelog) 写明，这一页由 GitHub 上的 CHANGELOG.md 生成。2026-12-08 打开时，最新版本标题是 **2.1.339**，日期是 December 7, 2026。
+文档站的 [changelog](https://code.claude.com/docs/en/changelog) 写明，这一页由 GitHub 上的 CHANGELOG.md 生成。2026-12-08 打开时，最新版本标题是 **2.1.339**，日期是 December 7, 2026。2026-12-15 再打开时，最新版本已是 2.1.347。
 
 和 Code Mode 直接相关的两句是：
 
@@ -115,8 +117,8 @@ Code Mode 文档仍写：
 1. 先看你装的版本。文档站 changelog 把这两处变化记在 2.1.339，日期 December 7, 2026。更早的版本不能套用这句更新说明。本文没有运行 `claude --version`。
 2. 把更新说明和 Code Mode 文档分开记。不要用其中一页覆盖另一页。
 3. 需要继续按 Code Mode 恢复会话时，按文档警告保留开关。不要假设关掉开关后一定能用普通工具接着恢复。
-4. 不要按更新说明去安排 Code Mode 里的 Remote Control 或后台副本，除非你打开的功能文档已经改成同一说法。2026-12-08 打开时，它还没有。
+4. 不要按更新说明去安排 Code Mode 里的 Remote Control 或后台副本，除非你打开的功能文档已经改成同一说法。2026-12-08 和 2026-12-15 打开时，它都还没有。
 
 ## 本文没有做哪些核验
 
-我们只打开了上面列出的官方页面。没有安装 Claude Code，没有升级到 2.1.339，没有打开 Code Mode，没有恢复会话，没有使用 Remote Control，也没有运行 `/background` 或 `/fork`。文中的冲突是文字核对，不是一次实测。若你阅读时官方页已经改了，以当时的页面为准。
+我们只打开了上面列出的官方页面，2026-12-08 一次，2026-12-15 又复核一次。没有安装 Claude Code，没有升级到 2.1.339，没有打开 Code Mode，没有恢复会话，没有使用 Remote Control，也没有运行 `/background` 或 `/fork`。文中的冲突是文字核对，不是一次实测。若你阅读时官方页已经改了，以当时的页面为准。
