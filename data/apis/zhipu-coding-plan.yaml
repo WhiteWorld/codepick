@@ -7,8 +7,8 @@ url: https://www.bigmodel.cn/glm-coding
 affiliate_url: null
 repo: null
 
-current_version: "GLM-5.3 / GLM-5.3-Flash"
-version_tracked_at: "2026-09-28"
+current_version: "GLM-5.4 / GLM-5.3 / GLM-5.3-Flash"
+version_tracked_at: "2026-12-15"
 
 pricing:
   model: subscription
@@ -19,25 +19,25 @@ pricing:
       period: month
       limits: "2,000 积分/5h，10,000 积分/周"
       limits_en: "2,000 credits/5h, 10,000 credits/week"
-      note: "新购个人月费 ¥118。订阅页同时显示 ¥94.4/月，与包季 8 折月均价相同，但这次正文没有写出「包季」。包年折合 ¥82.6/月仍是 2026-09-28 的记录，这次没看到。"
-      note_en: "New personal monthly price ¥118. The subscribe page also shows ¥94.4/month, equal to the old quarterly 20%-off equivalent, but this pass did not see the words for a quarterly plan. The annual equivalent ¥82.6/month remains the 2026-09-28 record and was not reprinted."
+      note: "新购个人连续包月 ¥118/月。2026-12-15 订阅页的「连续包季 8折」显示 ¥94.4/月（划线 ¥118/月），「连续包年 7折」显示 ¥82.6/月（划线 ¥118/月）；季付和年付都按 /月 显示，页面没有给出每季或每年总价。"
+      note_en: "New personal monthly plan ¥118/month. On 2026-12-15 the subscribe page shows ¥94.4/month (struck-through ¥118/month) under quarterly billing labeled 20% off, and ¥82.6/month (struck-through ¥118/month) under annual billing labeled 30% off. Quarterly and annual prices are shown per month; the page does not give a quarterly or annual total."
     - name: Pro
       price: 538
       period: month
       limits: "12,000 积分/5h，60,000 积分/周"
       limits_en: "12,000 credits/5h, 60,000 credits/week"
-      note: "新购个人月费 ¥538。订阅页同时显示 ¥430.4/月，与包季 8 折月均价相同，但这次正文没有写出「包季」。包年折合 ¥376.6/月仍是 2026-09-28 的记录，这次没看到。"
-      note_en: "New personal monthly price ¥538. The subscribe page also shows ¥430.4/month, equal to the old quarterly 20%-off equivalent, but this pass did not see the words for a quarterly plan. The annual equivalent ¥376.6/month remains the 2026-09-28 record and was not reprinted."
+      note: "新购个人连续包月 ¥538/月。2026-12-15 订阅页的「连续包季 8折」显示 ¥430.4/月（划线 ¥538/月），「连续包年 7折」显示 ¥376.6/月（划线 ¥538/月）；季付和年付都按 /月 显示，页面没有给出每季或每年总价。"
+      note_en: "New personal monthly plan ¥538/month. On 2026-12-15 the subscribe page shows ¥430.4/month (struck-through ¥538/month) under quarterly billing labeled 20% off, and ¥376.6/month (struck-through ¥538/month) under annual billing labeled 30% off. Quarterly and annual prices are shown per month; the page does not give a quarterly or annual total."
     - name: Max
       price: 1078
       period: month
       limits: "28,000 积分/5h，140,000 积分/周"
       limits_en: "28,000 credits/5h, 140,000 credits/week"
-      note: "新购个人月费 ¥1078。订阅页同时显示 ¥862.4/月，与包季 8 折月均价相同，但这次正文没有写出「包季」。包年折合 ¥754.6/月仍是 2026-09-28 的记录，这次没看到。"
-      note_en: "New personal monthly price ¥1078. The subscribe page also shows ¥862.4/month, equal to the old quarterly 20%-off equivalent, but this pass did not see the words for a quarterly plan. The annual equivalent ¥754.6/month remains the 2026-09-28 record and was not reprinted."
-  price_updated_at: "2026-11-03"
-  note: "此表为新购个人积分套餐的月费。2026-11-03 订阅页同时展示 ¥94.4/¥118、¥430.4/¥538、¥862.4/¥1078，都标成 /月。94.4、430.4、862.4 与原先记录的包季 8 折月均价相同，但这次正文没有写出「包季」或「8 折」。包年 7 折（¥82.6/¥376.6/¥754.6）这次没看到，仍是 2026-09-28 的记录。用量说明：5 小时积分在请求消耗后 5 小时刷新，周积分自下单起每 7 天刷新；高峰为周一至周五 14:00–18:00（UTC+8），非高峰模型调用按基础积分的 50% 抵扣。GLM-5.3 的 Input/Cached Input/Output 抵扣系数是 6.9/1.7/24，GLM-5.3-Flash 是 2.3/0.56/8，按每 10000 token 折算。ZCode 与 AutoClaw 在接入文档里标注 1.5 倍用量。OpenClaw 等通用 Agent 是次级调度，高负载会排队或限流。V1/V2 老用户价格与续订资格按官方权益说明处理；套餐限用于官方支持的工具，结算价格和限时活动以官网为准。"
-  note_en: "Monthly prices for new personal credit plans. On 2026-11-03 the subscribe page showed both ¥94.4/¥118, ¥430.4/¥538, and ¥862.4/¥1078, each labeled per month. 94.4, 430.4, and 862.4 match the previously recorded quarterly 20%-off equivalents, but this pass did not see the words for a quarterly plan or for 20% off. The annual 30%-off equivalents (¥82.6/¥376.6/¥754.6) were not reprinted and remain the 2026-09-28 record. The usage page says the 5-hour credits refresh 5 hours after consumption, and weekly credits refresh every 7 days from the order. Peak hours are Monday–Friday 14:00–18:00 UTC+8, and off-peak model calls cost 50% of base credits. Deduction coefficients per 10,000 tokens are Input/Cached/Output 6.9/1.7/24 for GLM-5.3 and 2.3/0.56/8 for GLM-5.3-Flash. The tools page marks ZCode and AutoClaw at 1.5× quota. OpenClaw and other general agents are secondary scheduling and can be queued or rate-limited under load. Legacy V1/V2 pricing and renewal eligibility follow the official notice. Use is limited to supported tools; checkout prices and temporary promotions follow the official site."
+      note: "新购个人连续包月 ¥1078/月。2026-12-15 订阅页的「连续包季 8折」显示 ¥862.4/月（划线 ¥1078/月），「连续包年 7折」显示 ¥754.6/月（划线 ¥1078/月）；季付和年付都按 /月 显示，页面没有给出每季或每年总价。"
+      note_en: "New personal monthly plan ¥1078/month. On 2026-12-15 the subscribe page shows ¥862.4/month (struck-through ¥1078/month) under quarterly billing labeled 20% off, and ¥754.6/month (struck-through ¥1078/month) under annual billing labeled 30% off. Quarterly and annual prices are shown per month; the page does not give a quarterly or annual total."
+  price_updated_at: "2026-12-15"
+  note: "此表为新购个人积分套餐的月费。2026-11-03 订阅页同时展示 ¥94.4/¥118、¥430.4/¥538、¥862.4/¥1078，都标成 /月。94.4、430.4、862.4 与原先记录的包季 8 折月均价相同，但这次正文没有写出「包季」或「8 折」。包年 7 折（¥82.6/¥376.6/¥754.6）这次没看到，仍是 2026-09-28 的记录。用量说明：5 小时积分在请求消耗后 5 小时刷新，周积分自下单起每 7 天刷新；高峰为周一至周五 14:00–18:00（UTC+8），非高峰模型调用按基础积分的 50% 抵扣。GLM-5.3 的 Input/Cached Input/Output 抵扣系数是 6.9/1.7/24，GLM-5.3-Flash 是 2.3/0.56/8，按每 10000 token 折算。ZCode 与 AutoClaw 在接入文档里标注 1.5 倍用量。OpenClaw 等通用 Agent 是次级调度，高负载会排队或限流。V1/V2 老用户价格与续订资格按官方权益说明处理；套餐限用于官方支持的工具，结算价格和限时活动以官网为准。 2026-12-15 在浏览器中打开订阅页（无需登录）：连续包月 Lite/Pro/Max 为 ¥118/¥538/¥1078 每月；连续包季 8 折为 ¥94.4/¥430.4/¥862.4 每月；连续包年 7 折为 ¥82.6/¥376.6/¥754.6 每月。套餐概览写所有套餐均支持 GLM-5.4、GLM-5.3、GLM-5.3-Flash，GLM-5.4 支持 1M 上下文；GLM-5.4 的 Input/Cached Input/Output 抵扣系数是 4.6/1.1/16。页面另写 11 月 24 日至 12 月 24 日调用 GLM-5.3-Flash 按原抵扣系数的 50% 结算。没有购买或查看账单"
+  note_en: "Monthly prices for new personal credit plans. On 2026-11-03 the subscribe page showed both ¥94.4/¥118, ¥430.4/¥538, and ¥862.4/¥1078, each labeled per month. 94.4, 430.4, and 862.4 match the previously recorded quarterly 20%-off equivalents, but this pass did not see the words for a quarterly plan or for 20% off. The annual 30%-off equivalents (¥82.6/¥376.6/¥754.6) were not reprinted and remain the 2026-09-28 record. The usage page says the 5-hour credits refresh 5 hours after consumption, and weekly credits refresh every 7 days from the order. Peak hours are Monday–Friday 14:00–18:00 UTC+8, and off-peak model calls cost 50% of base credits. Deduction coefficients per 10,000 tokens are Input/Cached/Output 6.9/1.7/24 for GLM-5.3 and 2.3/0.56/8 for GLM-5.3-Flash. The tools page marks ZCode and AutoClaw at 1.5× quota. OpenClaw and other general agents are secondary scheduling and can be queued or rate-limited under load. Legacy V1/V2 pricing and renewal eligibility follow the official notice. Use is limited to supported tools; checkout prices and temporary promotions follow the official site. On 2026-12-15 the subscribe page was opened in a browser without signing in: monthly billing is ¥118/¥538/¥1078 per month for Lite/Pro/Max; quarterly billing labeled 20% off is ¥94.4/¥430.4/¥862.4 per month; annual billing labeled 30% off is ¥82.6/¥376.6/¥754.6 per month. The plan overview says every plan supports GLM-5.4, GLM-5.3 and GLM-5.3-Flash, and that GLM-5.4 supports a 1M context; the GLM-5.4 Input/Cached Input/Output coefficients are 4.6/1.1/16. The page also says that from November 24 to December 24, GLM-5.3-Flash usage is charged at 50% of its usual coefficient. No purchase or billing check"
 
 scores:
   coding_ability: 8.8
@@ -49,6 +49,7 @@ scores:
 features:
   auto_mode: false
   supported_models:
+    - GLM-5.4
     - GLM-5.3
     - GLM-5.3-Flash
   api_protocol: "兼容 OpenAI / Anthropic 协议"
@@ -101,24 +102,28 @@ not_for_en:
 data_sources:
   - url: "https://www.bigmodel.cn/glm-coding"
     type: pricing
-    last_checked: "2026-11-03"
+    last_checked: "2026-12-15"
   - url: "https://docs.bigmodel.cn/cn/coding-plan/overview"
     type: documentation
-    last_checked: "2026-11-03"
+    last_checked: "2026-12-15"
   - url: "https://docs.bigmodel.cn/cn/coding-plan/notice/usage-revision"
     type: documentation
-    last_checked: "2026-11-03"
+    last_checked: "2026-12-15"
   - url: "https://docs.bigmodel.cn/cn/coding-plan/tool/others"
     type: documentation
-    last_checked: "2026-11-03"
+    last_checked: "2026-12-15"
   - url: "https://docs.bigmodel.cn/cn/coding-plan/faq"
     type: documentation
-    last_checked: "2026-11-03"
+    last_checked: "2026-12-15"
   - url: "https://docs.bigmodel.cn/cn/coding-plan/quick-start"
     type: documentation
-    last_checked: "2026-11-03"
+    last_checked: "2026-12-15"
 
 changelog:
+  - date: "2026-12-15"
+    type: pricing
+    summary: "资料复核：连续包月 ¥118/¥538/¥1078 不变；订阅页标明连续包季 8 折（¥94.4/¥430.4/¥862.4 每月）和连续包年 7 折（¥82.6/¥376.6/¥754.6 每月）。套餐概览新增 GLM-5.4，已加入 supported_models。积分额度未变。未购买，评分未改"
+    summary_en: "Record review: monthly prices stay ¥118/¥538/¥1078. The subscribe page labels quarterly billing 20% off (¥94.4/¥430.4/¥862.4 per month) and annual billing 30% off (¥82.6/¥376.6/¥754.6 per month). The plan overview adds GLM-5.4, now in supported_models. Credit quotas are unchanged. No purchase; scores unchanged"
   - date: "2026-11-03"
     type: feature
     summary: "订阅页仍显示 Lite/Pro/Max 月费 ¥118/¥538/¥1078，并同时展示 ¥94.4/¥430.4/¥862.4（都标 /月）。用量说明的积分额度未变。模型仍是 GLM-5.3 与 GLM-5.3-Flash，OX Alpha 是 Flash 的内测代号。接入工具页把可用客户端扩到 ZCode、AutoClaw、OpenClaw、Hermes Agent 等 23 个，ZCode 与 AutoClaw 标注 1.5 倍用量。包年 7 折金额这次没在正文里看到，仍留在套餐备注里，best_for 不再把它写成当前建议。"
@@ -140,7 +145,7 @@ changelog:
     summary: "结构性涨价：套餐价提升 30%+，取消首购优惠，保留季/年折扣"
     summary_en: "Structural repricing: 30%+ increase, no first-time discount, quarterly/annual discounts retained"
 
-last_full_review: "2026-11-03"
-next_review_due: "2026-12-03"
+last_full_review: "2026-12-15"
+next_review_due: "2027-01-14"
 review_frequency_days: 30
 confidence: high

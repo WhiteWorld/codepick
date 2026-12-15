@@ -14,16 +14,16 @@ pricing:
     - name: Lite
       price: 40
       period: month
-      limits: 活动至 2026-11-08，前两个月 ¥9.9，第三个月起 ¥40
+      limits: 原价 ¥40/月。2.5 折活动（前两个月 ¥9.9）已于 2026-11-08 结束，页面写明活动结束后新购、续费或升配不再享受该活动
       note: 折扣规则页原价 ¥40、活动价 ¥9.9。9.5 折裂变可叠加，页面没有写出叠加后的金额。
     - name: Pro
       price: 200
       period: month
-      limits: 用量约为 Lite 的 5 倍；活动至 2026-11-08，前两个月 ¥49.9，第三个月起 ¥200
+      limits: 用量约为 Lite 的 5 倍；原价 ¥200/月。2.5 折活动（前两个月 ¥49.9）已于 2026-11-08 结束
       note: 折扣规则页原价 ¥200、活动价 ¥49.9。活动页 Pro 月付卡片的价格字段写成 9.9 / 40/月，与这张表和季年划线价冲突，未采用。
-  price_updated_at: '2026-11-03'
-  note: 2026-11-03 打开了折扣规则页 https://www.volcengine.com/docs/82379/2525065 （页面 UpdatedTime 2026-07-27）和活动页 https://www.volcengine.com/L/s3lNTNYxaEc/ 。折扣规则表写 Lite 原价 40 元、折扣价 9.9 元，Pro 原价 200 元、折扣价 49.9 元。活动窗口是 2026-06-08 至 2026-11-08，每个账号最多两个月特惠，新购、续费、升配共享同一资格，第三个月起原价。9.5 折裂变可叠加，页面没有给出叠加后的金额；旧记录里的 ¥8.9 这次没出现，三个月 5 折也没出现。活动页连续包月的 Lite 卡片是 9.9、划线 40/月。Pro 月付卡片的 priceConfig 也写成 9.9 和 40/月，但 SKU 是 Coding_Plan_Pro_monthly，和折扣规则表以及季付划线 600/季、年付划线 2400/年对不上。本文件 Pro 月费仍取折扣规则表的 200。季/年划线价等于月费乘 3 或乘 12（Lite 120/季、480/年；Pro 600/季、2400/年）。连续包月页签的图片文件名是 2.5折，和折扣规则正文一致；连续包季、连续包年的图片文件名是 4.9折、8.7折，但卡片金额是季付 116.4 与 582、年付 456 与 2280，对不上这两个折扣，这里不把 4.9折或 8.7折写成现行折扣率。每 5 小时约 1200 / 6000 次这次的文档和活动页都没有，仍是更早的记录。套餐概览只写了 5 小时、每周一 00:00:00 的周限额、订阅月第 1 日 00:00:00 的月限额，没给次数，也没写时区。current_version 仍是旧标签 v2，这几页没有版本号。
-  note_en: On 2026-11-03 the discount-rules page https://www.volcengine.com/docs/82379/2525065 (page UpdatedTime 2026-07-27) and the activity page https://www.volcengine.com/L/s3lNTNYxaEc/ were opened. The rules table lists Lite at 40 yuan list / 9.9 yuan promo and Pro at 200 yuan list / 49.9 yuan promo. The window is 2026-06-08 through 2026-11-08. Each account gets at most two promo months, shared across new purchase, renewal, and upgrade, then list price. The referral promo can stack an extra 5% off (the page says 9.5折), and it does not print the combined amount.  The old 8.9 yuan figure and the three-month half-price claim were not on these pages. The activity page's monthly Lite card shows 9.9 against 40/month. The Pro monthly card's priceConfig also says 9.9 and 40/month, while its SKU is Coding_Plan_Pro_monthly. That conflicts with the rules table and with the quarterly 600 and annual 2400 strikethrough prices. This file keeps Pro at 200 from the rules table. Quarterly and annual strikethrough prices equal the monthly list times 3 or 12 (Lite 120/quarter and 480/year; Pro 600/quarter and 2400/year). The monthly tab image filename says 2.5折, matching the rules-page text. The quarterly and annual tab image filenames say 4.9折 and 8.7折, but the card amounts are 116.4 and 582 per quarter and 456 and 2280 per year, which do not match those two rates, so 4.9折 and 8.7折 are not recorded as current discount rates. The roughly 1,200 / 6,000 requests per 5 hours were not on the docs or the activity page and remain the earlier record. The plan overview names a 5-hour limit, a weekly limit resetting Monday 00:00:00, and a monthly limit resetting at 00:00:00 on day 1 of the subscription month. It does not give request counts or a timezone. current_version is still the old label v2. These pages do not print a version string.
+  price_updated_at: '2026-12-15'
+  note: 2026-11-03 打开了折扣规则页 https://www.volcengine.com/docs/82379/2525065 （页面 UpdatedTime 2026-07-27）和活动页 https://www.volcengine.com/L/s3lNTNYxaEc/ 。折扣规则表写 Lite 原价 40 元、折扣价 9.9 元，Pro 原价 200 元、折扣价 49.9 元。活动窗口是 2026-06-08 至 2026-11-08，每个账号最多两个月特惠，新购、续费、升配共享同一资格，第三个月起原价。9.5 折裂变可叠加，页面没有给出叠加后的金额；旧记录里的 ¥8.9 这次没出现，三个月 5 折也没出现。活动页连续包月的 Lite 卡片是 9.9、划线 40/月。Pro 月付卡片的 priceConfig 也写成 9.9 和 40/月，但 SKU 是 Coding_Plan_Pro_monthly，和折扣规则表以及季付划线 600/季、年付划线 2400/年对不上。本文件 Pro 月费仍取折扣规则表的 200。季/年划线价等于月费乘 3 或乘 12（Lite 120/季、480/年；Pro 600/季、2400/年）。连续包月页签的图片文件名是 2.5折，和折扣规则正文一致；连续包季、连续包年的图片文件名是 4.9折、8.7折，但卡片金额是季付 116.4 与 582、年付 456 与 2280，对不上这两个折扣，这里不把 4.9折或 8.7折写成现行折扣率。每 5 小时约 1200 / 6000 次这次的文档和活动页都没有，仍是更早的记录。套餐概览只写了 5 小时、每周一 00:00:00 的周限额、订阅月第 1 日 00:00:00 的月限额，没给次数，也没写时区。current_version 仍是旧标签 v2，这几页没有版本号。 2026-12-15 复核：折扣规则页（页面最近更新时间 2026.11.19 15:45:52）仍列 Lite 原价 40 元、Pro 原价 200 元，并写明「当前活动已结束。活动结束后新购、续费或升配的套餐，均不再享受本次活动权益」。套餐概览（更新时间 2026-12-10）的模型表新增 glm-5.4；模型上线公告写 glm-5.4 于 11.25 发布，glm-latest 对应 glm-5.4。kimi-k3 在套餐概览仍标「即将下线」，下线公告写它 2026-11-25 14:00:00（UTC+8）停止服务，但「已下线模型」表没有列出 kimi-k3，这里保留 kimi-k3 并记录这处不一致。同一页的 latest 别名仍把 minimax-latest 写成 minimax-m3、kimi-latest 写成 kimi-k2.7-code，这两个模型已在已下线表中。没有登录控制台或购买
+  note_en: On 2026-11-03 the discount-rules page https://www.volcengine.com/docs/82379/2525065 (page UpdatedTime 2026-07-27) and the activity page https://www.volcengine.com/L/s3lNTNYxaEc/ were opened. The rules table lists Lite at 40 yuan list / 9.9 yuan promo and Pro at 200 yuan list / 49.9 yuan promo. The window is 2026-06-08 through 2026-11-08. Each account gets at most two promo months, shared across new purchase, renewal, and upgrade, then list price. The referral promo can stack an extra 5% off (the page says 9.5折), and it does not print the combined amount.  The old 8.9 yuan figure and the three-month half-price claim were not on these pages. The activity page's monthly Lite card shows 9.9 against 40/month. The Pro monthly card's priceConfig also says 9.9 and 40/month, while its SKU is Coding_Plan_Pro_monthly. That conflicts with the rules table and with the quarterly 600 and annual 2400 strikethrough prices. This file keeps Pro at 200 from the rules table. Quarterly and annual strikethrough prices equal the monthly list times 3 or 12 (Lite 120/quarter and 480/year; Pro 600/quarter and 2400/year). The monthly tab image filename says 2.5折, matching the rules-page text. The quarterly and annual tab image filenames say 4.9折 and 8.7折, but the card amounts are 116.4 and 582 per quarter and 456 and 2280 per year, which do not match those two rates, so 4.9折 and 8.7折 are not recorded as current discount rates. The roughly 1,200 / 6,000 requests per 5 hours were not on the docs or the activity page and remain the earlier record. The plan overview names a 5-hour limit, a weekly limit resetting Monday 00:00:00, and a monthly limit resetting at 00:00:00 on day 1 of the subscription month. It does not give request counts or a timezone. current_version is still the old label v2. These pages do not print a version string. Rechecked 2026-12-15. The discount-rules page (last updated 2026.11.19 15:45:52) still lists Lite at 40 yuan and Pro at 200 yuan list price, and says the promotion has ended, so new purchases, renewals and upgrades after it ended no longer get it. The plan overview (updated 2026-12-10) adds glm-5.4 to its model table; the model-release page dates glm-5.4 to 11.25 and maps glm-latest to glm-5.4. kimi-k3 is still marked as retiring soon on the plan overview, and the deprecation page says its service ends at 2026-11-25 14:00:00 (UTC+8), but the retired-models table does not list kimi-k3, so kimi-k3 stays here with that inconsistency recorded. On the same page the latest aliases still map minimax-latest to minimax-m3 and kimi-latest to kimi-k2.7-code, both of which are in the retired table. No console login or purchase
 scores:
   coding_ability: 8
   cost_efficiency: 9.5
@@ -36,6 +36,7 @@ features:
   # 可配置 Model Name 以快速开始页为准。minimax-m3、kimi-k2.7-code 已过停服时间，且不在这份名单里。
   supported_models:
     - kimi-k3.1-pro
+    - glm-5.4
     - deepseek-v4.1-flash-economy
     - doubao-seed-evolving
     - kimi-k3
@@ -77,29 +78,33 @@ not_for:
 data_sources:
   - url: https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-feature-release
     type: changelog
-    last_checked: '2026-11-03'
+    last_checked: '2026-12-15'
   - url: https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-model-deprecation
     type: changelog
-    last_checked: '2026-11-03'
+    last_checked: '2026-12-15'
   - url: https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-plan-overview
     type: documentation
-    last_checked: '2026-11-03'
+    last_checked: '2026-12-15'
   - url: https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-get-started
     type: documentation
-    last_checked: '2026-11-03'
+    last_checked: '2026-12-15'
   - url: https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-model-release
     type: announcement
-    last_checked: '2026-11-03'
+    last_checked: '2026-12-15'
   - url: https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-model-discount
     type: pricing
-    last_checked: '2026-11-03'
+    last_checked: '2026-12-15'
   - url: https://www.volcengine.com/docs/82379/2525065
     type: pricing
-    last_checked: '2026-11-03'
+    last_checked: '2026-12-15'
   - url: https://www.volcengine.com/L/s3lNTNYxaEc/
     type: pricing
-    last_checked: '2026-11-03'
+    last_checked: '2026-12-15'
 changelog:
+  - date: '2026-12-15'
+    type: pricing
+    summary: 资料复核：2.5 折活动已结束，折扣规则页仍列 Lite ¥40、Pro ¥200 原价，limits 改为原价并注明活动已结束。套餐概览模型表新增 glm-5.4（11.25 上线），加入 supported_models。kimi-k3 的下线时间已过，但概览仍标即将下线、已下线表未列，保留并记录不一致。未登录或购买，评分未改
+    summary_en: "Record review: the 2.5-zhe promotion has ended, and the discount-rules page still lists Lite CNY 40 and Pro CNY 200 list prices. The limits now state the list price and that the promotion ended. The plan overview adds glm-5.4 (released 11.25), now in supported_models. The kimi-k3 shutdown time has passed, but the overview still says retiring soon and the retired table does not list it, so it is kept with the inconsistency recorded. No login or purchase; scores unchanged"
   - date: '2026-11-03'
     type: model
     summary: 快速开始的可配置 Model Name 新增 kimi-k3.1-pro（功能发布 10.24），不再包含 minimax-m3 和 kimi-k2.7-code。两则停服时间都已过（minimax-m3 为 2026-11-02 14:00:00 UTC+8，kimi-k2.7-code 为 2026-10-28 14:00:00 UTC+8），supported_models 按可配置名单去掉这两个 ID。下线公告的已下线表还没列入它们，套餐概览仍标即将下线，latest 别名仍指向 minimax-m3 与 kimi-k2.7-code。模型上线页把 deepseek-latest 写成 deepseek-v4-pro，下线页写成 deepseek-v4.1-flash。抵扣活动页把 kimi-k3 的日期写到 2026-10-25，状态表仍写进行中，套餐概览的现行活动条没有 kimi-k3。deepseek-v4.1-flash 与 economy 的 5 折写到 2026-12-30 23:59:59，kimi-k3.1-pro 写到 2026-11-09 23:59:59，Auto 写到 2026-11-08 23:59:59 并会路由到 kimi-k3.1-pro。这几段都没写时区。
@@ -133,7 +138,7 @@ changelog:
   - date: '2026-01-10'
     type: feature
     summary: 支持接入 Trae / Claude Code / Cursor 等更多客户端
-last_full_review: '2026-11-03'
-next_review_due: '2026-12-03'
+last_full_review: '2026-12-15'
+next_review_due: '2027-01-14'
 review_frequency_days: 30
 confidence: medium
