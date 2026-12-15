@@ -4,8 +4,8 @@ type: app
 logo: /images/yap.png
 url: https://yapapp.cc
 repo: null
-current_version: '0.7.50'
-version_tracked_at: '2026-10-26'
+current_version: '0.7.89'
+version_tracked_at: '2026-12-15'
 tagline: 闭源桌面听写。按住快捷键把话打进当前窗口；网站版识别据称在本机，但仍要账号，并会上报听写次数
 tagline_en: Closed-source desktop dictation. Hold a shortcut and it types into the focused window. The website edition describes on-device recognition, but it still needs an account and reports dictation counts
 pricing:
@@ -17,9 +17,9 @@ pricing:
       period: month
       limits: 定价页写月付 $6.90，或年付 $69。邮箱账号可先听写 3 天，不要银行卡；要继续就用银行卡开 10 天试用，结束前取消不计费。没有长期免费档。一份订阅覆盖该账号连接的设备。Mac App Store 版是另一套订阅，支持页没有标价。本次没有走结账
       limits_en: The pricing page lists $6.90/month or $69/year. An email account can dictate for 3 days with no card; continuing requires a 10-day card trial, and cancelling before it ends avoids the charge. There is no lasting free plan. One subscription covers the devices connected to that account. The Mac App Store edition is a separate subscription, and the support page does not list its price. Checkout was not completed
-  price_updated_at: '2026-10-26'
-  note: 2026-10-26 核对 https://yapapp.cc/download 、https://yapapp.cc/pricing 、https://yapapp.cc/voice-coding 、https://yapapp.cc/windows 、https://yapapp.cc/support 、https://yapapp.cc/legal/privacy 和 https://github.com/founden-bot/yap-releases/releases/tag/v0.7.50 。没有安装。GitHub v0.7.50（2026-10-25）是 Windows 与 Android 安装包；下载页的 Mac 包写 142 MB、Developer ID 签名并公证，但没有印版本号。2026-10-13 的 v0.7.40 说明曾写「无账号可听写 3 天」，与现在的定价页、下载页和隐私政策不一致，这里采用后三者。定价页另有邀请抵扣，未当折扣核实。延迟没有复现
-  note_en: Checked 2026-10-26 at https://yapapp.cc/download , https://yapapp.cc/pricing , https://yapapp.cc/voice-coding , https://yapapp.cc/windows , https://yapapp.cc/support , https://yapapp.cc/legal/privacy , and https://github.com/founden-bot/yap-releases/releases/tag/v0.7.50 . The app was not installed. GitHub v0.7.50 (2026-10-25) publishes Windows and Android installers. The download page's Mac build is listed as 142 MB, Developer ID signed and notarized, with no version string. The v0.7.40 notes from 2026-10-13 said three days with no account, which does not match the current pricing, download, and privacy pages; those three are what this record uses. The pricing page also describes an invite credit; it was not checked as a discount. Latency was not reproduced
+  price_updated_at: '2026-12-15'
+  note: 2026-10-26 核对 https://yapapp.cc/download 、https://yapapp.cc/pricing 、https://yapapp.cc/voice-coding 、https://yapapp.cc/windows 、https://yapapp.cc/support 、https://yapapp.cc/legal/privacy 和 https://github.com/founden-bot/yap-releases/releases/tag/v0.7.50 。没有安装。GitHub v0.7.50（2026-10-25）是 Windows 与 Android 安装包；下载页的 Mac 包写 142 MB、Developer ID 签名并公证，但没有印版本号。2026-10-13 的 v0.7.40 说明曾写「无账号可听写 3 天」，与现在的定价页、下载页和隐私政策不一致，这里采用后三者。定价页另有邀请抵扣，未当折扣核实。延迟没有复现 2026-12-15 复核：定价页仍写月付 $6.90、年付 $69，另列出一次性购买一年 $69（不续订）、Setapp 版和团队价（3 人起每人每年 $55.20）。下载页仍写邮箱账号 3 天、不要银行卡，之后银行卡 10 天试用。GitHub 发布页最新的 Windows 安装包是 v0.7.89（2026-12-07），最新的 Android 包是 v0.7.90（2026-12-13）；Mac 包仍未印版本号。v0.7.89 的发布说明新增 Words 自定义词表，Windows 页写 Words 可用于 Mac、Windows 和 iPhone，Android 随后支持。隐私政策仍写订阅检查会带上当天完成的听写条数。没有安装，没有走结账
+  note_en: Checked 2026-10-26 at https://yapapp.cc/download , https://yapapp.cc/pricing , https://yapapp.cc/voice-coding , https://yapapp.cc/windows , https://yapapp.cc/support , https://yapapp.cc/legal/privacy , and https://github.com/founden-bot/yap-releases/releases/tag/v0.7.50 . The app was not installed. GitHub v0.7.50 (2026-10-25) publishes Windows and Android installers. The download page's Mac build is listed as 142 MB, Developer ID signed and notarized, with no version string. The v0.7.40 notes from 2026-10-13 said three days with no account, which does not match the current pricing, download, and privacy pages; those three are what this record uses. The pricing page also describes an invite credit; it was not checked as a discount. Latency was not reproduced Rechecked 2026-12-15. The pricing page still lists $6.90/month and $69/year, and also lists a one-time $69 year with no renewal, a Setapp edition, and team pricing (from 3 people, $55.20 per person per year). The download page still says 3 days with an email account and no card, then a 10-day card trial. On GitHub the newest Windows installer is v0.7.89 (2026-12-07) and the newest Android build is v0.7.90 (2026-12-13); the Mac build still prints no version. The v0.7.89 notes add a Words custom vocabulary, and the Windows page says Words works on Mac, Windows and iPhone, with Android next. The privacy policy still says the subscription check includes how many dictations finished that day. Not installed, and checkout was not completed
 # Scores are CodePick's from vendor pages only. The app was not installed.
 # coding_ability 5: Yap types into the focused window. It does not write code. Not tested.
 # cost_efficiency 6: published price is $6.90/month or $69/year after a short trial. No lasting free tier. Competitor prices were not rechecked.
@@ -63,19 +63,19 @@ not_for_en:
   - A hard requirement that the app never touch the network and never need an account
   - Expecting the voice app to edit code, keep a project vocabulary, or press Enter
 pros:
-  - 下载页同时给出 Mac 与 Windows。Windows 含 x64 和 Arm64。GitHub v0.7.50 附有这两种 Windows 包和 Android APK
+  - 下载页同时给出 Mac 与 Windows。Windows 含 x64 和 Arm64。GitHub 上 v0.7.89 附有两种 Windows 包，v0.7.90 附有 Android APK
   - 语音编程页写网站版把文字打进当前窗口，不按 Enter，也不改剪贴板。Windows 页写 Parakeet 在本机处理器上运行
   - 隐私政策写音频和正文不上云、History 不同步。Mac 网站版安装包写明已签名并公证
 pros_en:
-  - The download page offers both Mac and Windows. Windows includes x64 and Arm64. GitHub v0.7.50 attaches both Windows builds and Android APKs
+  - The download page offers both Mac and Windows. Windows includes x64 and Arm64. GitHub v0.7.89 attaches both Windows builds, and v0.7.90 attaches the Android APKs
   - The voice-coding page says the website edition types into the focused window, does not press Enter, and does not change the clipboard. The Windows page says Parakeet runs on the PC's processor
   - The privacy policy says audio and finished text are not uploaded, and History is not synced. The Mac website build is described as signed and notarized
 cons:
-  - 没有长期免费档。3 天之后要银行卡试用。Mac App Store 版不能打进其他应用，只能复制到剪贴板。没有自定义词表，语言列表里没有中文
+  - 没有长期免费档。3 天之后要银行卡试用。Mac App Store 版不能打进其他应用，只能复制到剪贴板。自定义词表 Words 目前写明支持 Mac、Windows 和 iPhone，Android 随后支持；语言列表里没有中文
   - 网站版不是「装完即离线」。有效期内离线最多约 24 小时，而且订阅检查会带上当天完成的听写条数。产品 FAQ 写的「不上传用量统计」和隐私政策不一致
   - Windows 安装包页面写明尚未代码签名。iPhone 仍是 TestFlight。没有 Linux 桌面版，也没有 Intel Mac。本次没有安装，延迟是厂商自测
 cons_en:
-  - No lasting free plan. After 3 days the trial needs a card. The Mac App Store edition cannot type into other apps and copies to the clipboard instead. There is no custom vocabulary, and the language list does not include Chinese
+  - No lasting free plan. After 3 days the trial needs a card. The Mac App Store edition cannot type into other apps and copies to the clipboard instead. The custom vocabulary, Words, is listed for Mac, Windows and iPhone, with Android next; the language list does not include Chinese
   - The website edition is not offline after install. Offline use lasts up to about 24 hours inside an active period, and the subscription check includes how many dictations finished that day. The product FAQ's "no usage statistics" line does not match the privacy policy
   - The Windows page says the installer is not code-signed yet. iPhone is still TestFlight. There is no Linux desktop app and no Intel Mac build. This review did not install Yap. The latency figures are the vendor's own
 quick_start:
@@ -92,37 +92,41 @@ china_note_en: No mainland-China documentation was found, and downloads, sign-in
 data_sources:
   - url: https://yapapp.cc/download
     type: docs
-    last_checked: '2026-10-26'
+    last_checked: '2026-12-15'
   - url: https://yapapp.cc/pricing
     type: pricing
-    last_checked: '2026-10-26'
+    last_checked: '2026-12-15'
   - url: https://yapapp.cc/voice-coding
     type: docs
-    last_checked: '2026-10-26'
+    last_checked: '2026-12-15'
   - url: https://yapapp.cc/windows
     type: docs
-    last_checked: '2026-10-26'
+    last_checked: '2026-12-15'
   - url: https://yapapp.cc/support
     type: docs
-    last_checked: '2026-10-26'
+    last_checked: '2026-12-15'
   - url: https://yapapp.cc/legal/privacy
     type: docs
-    last_checked: '2026-10-26'
+    last_checked: '2026-12-15'
   - url: https://yapapp.cc/wispr-flow-alternative
     type: docs
-    last_checked: '2026-10-26'
-  - url: https://github.com/founden-bot/yap-releases/releases/tag/v0.7.50
+    last_checked: '2026-12-15'
+  - url: https://github.com/founden-bot/yap-releases/releases
     type: docs
-    last_checked: '2026-10-26'
+    last_checked: '2026-12-15'
   - url: https://github.com/founden-bot/yap-mcp
     type: repo
-    last_checked: '2026-10-26'
+    last_checked: '2026-12-15'
 changelog:
+  - date: '2026-12-15'
+    type: feature
+    summary: 资料复核：价格仍为月付 $6.90、年付 $69。GitHub 最新 Windows 包 v0.7.89（2026-12-07）、最新 Android 包 v0.7.90（2026-12-13）。新增 Words 自定义词表，页面写明支持 Mac、Windows 和 iPhone，原记录「没有自定义词表」已改正。未安装，评分未改
+    summary_en: "Record review: price is still $6.90/month or $69/year. The newest GitHub Windows build is v0.7.89 (2026-12-07) and the newest Android build is v0.7.90 (2026-12-13). A Words custom vocabulary was added and is listed for Mac, Windows and iPhone; the old “no custom vocabulary” line is corrected. Not installed; scores unchanged"
   - date: '2026-10-26'
     type: launch
     summary: 按官网下载、定价、隐私政策和 GitHub v0.7.50 加入工具库。未安装。评分不采用厂商的速度和隐私口号。延迟未复现
     summary_en: Added from the download page, pricing page, privacy policy, and GitHub v0.7.50. Not installed. Scores do not follow the vendor's speed or privacy slogans. Latency was not reproduced
-last_full_review: '2026-10-26'
-next_review_due: '2026-11-25'
+last_full_review: '2026-12-15'
+next_review_due: '2027-01-14'
 review_frequency_days: 30
 confidence: low
